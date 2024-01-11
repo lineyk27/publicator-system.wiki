@@ -20,15 +20,18 @@ Requirements:
 - Show posts based on recomendation for selected period
 ## Commentaries
 Objective: give user ability to discuss publication
+
 Requirements: 
 - Allow user to create commentaries to posts
 - Allow user to reply to commentaries of other users
 ## Reactions
 Objective: give user ability to give reaction to publication
+
 Requirements:
 - Allow users to like or dislike posts
 ## Bookmarks
 Objective: give user ability to save posts for later reading
+
 Requirements:
 - Allow user to add posts to bookmarks
-- Show bookmarked posts as separeta list
+- Show bookmarked posts as separate list
