@@ -28,3 +28,6 @@ Implement detailed logging to track user activities, security events, and potent
 - Third-Party Security
 
 Monitoring third-party services and libraries for security vulnerabilities.
+
+![security](https://github.com/lineyk27/publicator-system/assets/46594958/709c3c18-a34c-405b-b87c-76631c0aaf3b)
+
