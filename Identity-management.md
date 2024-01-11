@@ -1,4 +1,4 @@
-# Identify management
+# Identity management
 ### Overview
 Site needs to differ anonymous and signed-in user. On opening web-site, for anonymous user sign-in form is shown, and 
 ability to sign-out is provided.
