@@ -1,1 +1,1 @@
-![deploy](https://github.com/lineyk27/publicator-system/assets/46594958/b1016822-b9c5-4277-a053-b7d3d2775e4f)
+![deploy](https://github.com/lineyk27/publicator-system/assets/46594958/0c3c1e14-ba7a-43be-8166-81bab95a1c33)
