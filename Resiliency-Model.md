@@ -1,2 +1,4 @@
 # Component Interaction Diagram
-![cidp](https://github.com/lineyk27/publicator-system/assets/46594958/3d9e866a-f87f-4e31-8ed7-3ae6e31b87b3)
+## CID
+![cid_new2](https://github.com/lineyk27/publicator-system/assets/46594958/93df58cb-f9ab-4c27-90cf-47c92928412f)
+
