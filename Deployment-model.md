@@ -1,2 +1,2 @@
 ## Deployment scheme
-![deploy](https://github.com/lineyk27/publicator-system/assets/46594958/0719957b-cfb2-4dac-9389-c3b867a3af57)
+![deploy](https://github.com/lineyk27/publicator-system/assets/46594958/b93dec0d-0b03-4b53-a423-8cd1d773f9ce)
